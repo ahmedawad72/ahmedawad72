@@ -4,10 +4,10 @@
 
 **Backend Software Engineer** specializing in high-performance **.NET systems**, **distributed architectures**, and **database internals**. Driven by algorithmic problem-solving and clean system design.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Ahmed%20Awad-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmedawad72.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Awad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-awad-199bab1b7/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/aawad1130/)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a7med3wad3mar@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmedawad72.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-awad-199bab1b7/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/aawad1130/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a7med3wad3mar@gmail.com)
 
 </div>
 
