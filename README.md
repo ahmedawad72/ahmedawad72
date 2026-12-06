@@ -1,105 +1,59 @@
 <div align="center">
 
-# Hi there, I'm Ahmed Awad 👋
+# Ahmed Awad
 
-**Backend Software Engineer** specializing in high-performance **.NET systems**, **distributed architectures**, and **database internals**. Driven by algorithmic problem-solving and clean system design.
+**Computer Science graduate · Backend Software Engineer**
+
+I build dependable backend and data-intensive software. My interests in distributed systems, database transactions, software reliability, and multimedia processing grew from building video platforms and asynchronous services.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmedawad72.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-awad-199bab1b7/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/aawad1130/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a7med3wad3mar@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-awad-backend/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aawad1130@gmail.com)
 
 </div>
 
-<br>
+## Research interests
+
+I am interested in **reliable distributed and data-intensive systems**, including fault tolerance, transaction processing, and database performance. I also want to study **software engineering for backend services**, particularly automated testing, observability, and architecture evolution. Video processing and streaming provide concrete applications for these questions.
+
+These are research directions I hope to develop through graduate study; the work below is engineering experience that motivated them.
+
+## Selected projects
+
+### [Video Service](https://github.com/ahmedawad72/video-service) — reliable video processing
+
+**Independent project (ongoing) · .NET 10, ASP.NET Core, EF Core, SQLite, FFmpeg, HLS, xUnit**
+
+A standalone extension of my ArabTube graduation project. The service persists processing jobs, uses renewable leases and bounded retries for recovery, and validates HLS output before a processing attempt becomes eligible for playback. Integration tests exercise lifecycle, recovery, publication rollback, and blocked playback after failure. The repository includes its architecture, setup steps, tests, and evaluation tooling.
+
+### AlDar — multi-teacher learning platform
+
+**ASP.NET Core (.NET 10), Angular, EF Core, SQL Server, xUnit, Bunny Stream**
+
+Developed the backend and Angular client for a multi-teacher platform. The design separates global accounts, teacher-space membership, assistant permissions, and course-access grants. It uses tenant-scoped authorization, revocable grants with optimistic concurrency, and hashed refresh-token rotation. The project also integrates resumable video uploads and signed playback, with unit and HTTP integration tests for access and session behavior.
+
+*The AlDar source repositories are private; this summary describes my engineering work without presenting them as publicly accessible.*
+
+### [ArabTube](https://github.com/ahmedawad72/ArabTube) — graduation project
+
+**Collaborative project · ASP.NET Core, SQL Server, Azure Blob Storage, FFmpeg, Identity, Serilog**
+
+Contributed to a layered video platform combining relational metadata, cloud storage, and FFmpeg transcoding into multiple output resolutions. I worked on caching, JWT authentication, and structured logging. Building ArabTube led me to investigate failure recovery, media validation, and publication consistency more deeply in Video Service.
+
+## Education and teaching
+
+- **B.Sc. in Computer Science**, Faculty of Computers and Artificial Intelligence, Beni-Suef University (2024). GPA: **3.22/4.00 (Very Good)**; ArabTube graduation project: **Excellent (A+)**.
+- **ICPC Community, Beni-Suef University:** progressed from Mentor to Vice Head and Head. Delivered algorithms and data-structures workshops for **200+ students**, coordinated **20+ mentors**, and coached teams that qualified for ECPC finals.
+- **Egyptian Collegiate Programming Contest finalist:** 2022 and 2023.
+- **Private ICT and Computer Science teacher:** teach programming, algorithms, SQL, networking, and computing across Cambridge/Edexcel IGCSE and American curricula.
+
+## Tools I use
+
+**Languages:** C#, C++, Python, SQL, JavaScript, TypeScript  
+**Backend and data:** ASP.NET Core, EF Core, SQL Server, PostgreSQL, SQLite, REST APIs  
+**Systems and media:** RabbitMQ, MassTransit, FFmpeg, HLS, Azure Blob Storage  
+**Testing and development:** xUnit, HTTP integration testing, Git, Docker, Angular
 
 ---
 
-## ⚡ Quick Overview
-
-- 🔭 **Currently Building:** Distributed & event-driven microservices using **.NET 9**, **MassTransit**, and **RabbitMQ**.
-- 💡 **Core Expertise:** Distributed Systems, Clean Architecture, Database Query Optimization, and RESTful APIs.
-- 🧩 **Competitive Programming:** 2x ECPC Finalist with **2,000+ problems solved** across platforms.
-- 🎓 **Education:** B.S. in Computers & AI (GPA: 3.2 — Very Good | Graduation Project: $A+$).
-
----
-
-## 💻 Tech Stack & Tooling
-
-<table>
-  <tr>
-    <td width="22%"><strong>Languages</strong></td>
-    <td><code>C#</code> <code>C++</code> <code>Python</code> <code>SQL</code> <code>JavaScript</code> <code>HTML/CSS</code></td>
-  </tr>
-  <tr>
-    <td><strong>Backend & Frameworks</strong></td>
-    <td><code>.NET 9 / .NET 8</code> <code>ASP.NET Core</code> <code>EF Core</code> <code>LINQ</code> <code>MediatR (CQRS)</code> <code>MassTransit</code></td>
-  </tr>
-  <tr>
-    <td><strong>Architecture</strong></td>
-    <td><code>Clean Architecture</code> <code>Microservices</code> <code>Event-Driven</code> <code>Repository & Unit of Work Patterns</code></td>
-  </tr>
-  <tr>
-    <td><strong>Databases & Storage</strong></td>
-    <td><code>SQL Server</code> <code>PostgreSQL</code> <code>Database Internals</code> <code>Azure Blob Storage</code></td>
-  </tr>
-  <tr>
-    <td><strong>DevOps & Tools</strong></td>
-    <td><code>Docker</code> <code>Docker Compose</code> <code>RabbitMQ</code> <code>Git</code> <code>Postman</code> <code>Serilog</code> <code>Visual Studio</code></td>
-  </tr>
-</table>
-
----
-
-## 🛠 Featured Projects
-
-<details open>
-<summary><b>🎬 ArabTube — High-Performance Video Streaming Engine</b></summary>
-<br>
-
-* Engineered an FFmpeg processing pipeline converting uploads into $720p$, $480p$, and $360p$ variants.
-* Implemented in-memory caching that cut database query load by **40%**.
-* Architected a 4-tier structure featuring 62 RESTful endpoints secured via JWT & Microsoft Identity.
-</details>
-
-<details>
-<summary><b>📦 Distributed Order & Inventory Management System</b></summary>
-<br>
-
-* Built with **.NET 9**, MassTransit, and RabbitMQ to process real-time order validation and stock events.
-* Applied resilience patterns including idempotent message handling, transaction coordination, and error logging under high concurrent load.
-* Fully containerized with Docker Compose (RabbitMQ, SQL Server, and microservices).
-</details>
-
-<details>
-<summary><b>🏢 Company Employees Management System</b></summary>
-<br>
-
-* Built on **.NET 8** with Clean Architecture and MediatR implementing CQRS to decouple read/write concerns.
-* Implemented advanced querying (pagination, filtering, sorting), global exception handling, and achieved **85%+ test coverage**.
-</details>
-
----
-
-## 🏆 Achievements & Community Leadership
-
-- 🏅 **2x ECPC Finalist** *(2022, 2023)*
-- 👑 **Head of ICPC Community** | *Beni-Suef University (2022–2024)*
-- 🧠 Mentored 20+ competitive programmers in algorithms and computer science fundamentals.
-
----
-
-<div align="center">
-
-### 📊 GitHub Stats
-
-<a href="https://github.com/ahmedawad72">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=ahmedawad72&show_icons=true&theme=dark&include_all_commits=true&count_private=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedawad72&layout=compact&theme=dark" />
-</a>
-
-<br><br>
-
-📫 **Let's Connect:** Check out my **[Portfolio](https://ahmedawad72.github.io/)**, reach me on **[LinkedIn](https://www.linkedin.com/in/ahmed-awad-199bab1b7/)**, or send an email to **a7med3wad3mar@gmail.com**!
-
-</div>
+📫 **Contact:** [aawad1130@gmail.com](mailto:aawad1130@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmed-awad-backend/)
