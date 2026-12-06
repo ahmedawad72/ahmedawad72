@@ -1,34 +1,58 @@
 <div align="center">
 
+<img src="https://avatars.githubusercontent.com/u/76975065?v=4" width="96" alt="Ahmed Awad" />
+
 # Ahmed Awad
 
 **Backend Software Engineer · C# / .NET**
 
-I build APIs and background services with an eye on reliability, data integrity, and clear system boundaries.
+Building reliable APIs, background services, and data-intensive applications.
 
-[Portfolio](https://ahmedawad72.github.io/) · [LinkedIn](https://www.linkedin.com/in/ahmed-awad-backend/) · [Email](mailto:aawad1130@gmail.com)
+<a href="https://ahmedawad72.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1f2937?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/ahmed-awad-backend/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:aawad1130@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-374151?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
-## What I'm building
+<br />
 
-- **[Video Service](https://github.com/ahmedawad72/video-service)** — a standalone FFmpeg/HLS processing service. Durable jobs, lease-based ownership, retries, output validation, and publication rules keep playback tied to a validated processing attempt. The repository includes architecture notes, integration tests, and local evaluation tooling.
-- **AlDar** — a multi-teacher learning platform built with ASP.NET Core and Angular. My current work covers tenant-scoped access, course grants, session security, and protected video delivery. The application repositories are private.
+## 🚀 Featured work
 
-## Featured repository
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ahmedawad72/video-service">Video Service</a></h3>
+<p>A standalone FFmpeg/HLS processing service. Durable jobs, lease-based ownership, retries, output validation, and publication rules keep playback tied to a validated attempt.</p>
+<p><img alt=".NET 10" src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" /> <img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" /></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ahmedawad72/ArabTube">ArabTube</a></h3>
+<p>A collaborative video platform built with ASP.NET Core, SQL Server, Azure Blob Storage, and FFmpeg. The video delivery work inspired the independent Video Service project.</p>
+<p><img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" /> <img alt="SQL Server" src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" /> <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" /></p>
+</td>
+</tr>
+</table>
 
-### [ArabTube](https://github.com/ahmedawad72/ArabTube)
+### Currently building
 
-A collaborative video-platform graduation project with an ASP.NET Core backend, SQL Server, Azure Blob Storage, and FFmpeg. Working on its video delivery and backend services sparked the independent Video Service project above.
+**AlDar** is a multi-teacher learning platform with an ASP.NET Core backend and Angular client. I'm working on tenant-scoped access, course grants, session security, and protected video delivery. Its repositories are private.
 
-## Engineering focus
+## 🧰 Toolkit
 
-I enjoy working through the failure cases behind seemingly simple features: interrupted jobs, stale workers, concurrent updates, authorization boundaries, and media that should never be served before validation. I use tests and observable state transitions to make those decisions easier to inspect.
+<div align="center">
 
-**Stack:** C#, ASP.NET Core, EF Core, SQL Server, SQLite, RabbitMQ, FFmpeg/HLS, xUnit, Docker, Angular.
+<img src="https://skillicons.dev/icons?i=cs,dotnet,angular,postgres,docker,git&theme=light&perline=6" alt="C sharp, .NET, Angular, PostgreSQL, Docker, and Git" />
+
+</div>
+
+**Also working with:** EF Core · SQL Server · SQLite · RabbitMQ · FFmpeg/HLS · xUnit
+
+## ⚙️ How I work
+
+I care about the failure cases behind everyday features: interrupted jobs, stale workers, concurrent updates, authorization boundaries, and media that should not be served before validation. Tests and observable state transitions make those decisions easier to inspect.
 
 Outside project work, I've mentored algorithms and problem solving in the Beni-Suef University ICPC community and reached the ECPC finals twice.
 
 ---
 
-If you'd like to discuss backend systems or one of these projects, [get in touch](mailto:aawad1130@gmail.com).
+<div align="center">Have a question about a project? <a href="mailto:aawad1130@gmail.com">Get in touch</a>.</div>
