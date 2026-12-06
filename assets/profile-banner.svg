@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+<title id="title">Ahmed Awad — Backend Software Engineer</title>
+<desc id="desc">A dark navy banner with teal accents, network and media processing motif, and Ahmed Awad's name.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#172b46"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42d6c4"/><stop offset="1" stop-color="#5fa8ff"/></linearGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#91a8bd" opacity=".17"/></pattern>
+</defs>
+<rect width="1200" height="270" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="270" rx="22" fill="url(#dots)"/>
+<rect x="0" y="0" width="8" height="270" rx="4" fill="url(#accent)"/>
+<text x="68" y="65" fill="#62d9ca" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">BACKEND SOFTWARE ENGINEER</text>
+<text x="65" y="140" fill="#f5f8ff" font-family="Segoe UI, Arial, sans-serif" font-size="61" font-weight="700">Ahmed Awad</text>
+<rect x="68" y="169" width="75" height="4" rx="2" fill="url(#accent)"/>
+<text x="68" y="213" fill="#c2cfdf" font-family="Segoe UI, Arial, sans-serif" font-size="24">Reliable APIs · background services · video infrastructure</text>
+<g fill="none" stroke="#67b8cf" stroke-width="2" opacity=".48">
+  <path d="M842 66h95l48 38h98M842 135h69l42 42h130M865 205h72l48-38h98"/>
+  <circle cx="842" cy="66" r="8" fill="#42d6c4" stroke="none"/>
+  <circle cx="842" cy="135" r="8" fill="#5fa8ff" stroke="none"/>
+  <circle cx="865" cy="205" r="8" fill="#42d6c4" stroke="none"/>
+  <circle cx="1083" cy="104" r="8" fill="#5fa8ff" stroke="none"/>
+  <circle cx="1083" cy="177" r="8" fill="#42d6c4" stroke="none"/>
+</g>
+<rect x="945" y="107" width="65" height="57" rx="12" fill="#203954" stroke="#62d9ca" stroke-width="2"/>
+<path d="M971 122v27l22-13.5z" fill="#62d9ca"/>
+</svg>
