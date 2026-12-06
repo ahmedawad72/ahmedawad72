@@ -2,58 +2,33 @@
 
 # Ahmed Awad
 
-**Computer Science graduate · Backend Software Engineer**
+**Backend Software Engineer · C# / .NET**
 
-I build dependable backend and data-intensive software. My interests in distributed systems, database transactions, software reliability, and multimedia processing grew from building video platforms and asynchronous services.
+I build APIs and background services with an eye on reliability, data integrity, and clear system boundaries.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahmedawad72.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-awad-backend/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aawad1130@gmail.com)
+[Portfolio](https://ahmedawad72.github.io/) · [LinkedIn](https://www.linkedin.com/in/ahmed-awad-backend/) · [Email](mailto:aawad1130@gmail.com)
 
 </div>
 
-## Research interests
+## What I'm building
 
-I am interested in **reliable distributed and data-intensive systems**, including fault tolerance, transaction processing, and database performance. I also want to study **software engineering for backend services**, particularly automated testing, observability, and architecture evolution. Video processing and streaming provide concrete applications for these questions.
+- **[Video Service](https://github.com/ahmedawad72/video-service)** — a standalone FFmpeg/HLS processing service. Durable jobs, lease-based ownership, retries, output validation, and publication rules keep playback tied to a validated processing attempt. The repository includes architecture notes, integration tests, and local evaluation tooling.
+- **AlDar** — a multi-teacher learning platform built with ASP.NET Core and Angular. My current work covers tenant-scoped access, course grants, session security, and protected video delivery. The application repositories are private.
 
-These are research directions I hope to develop through graduate study; the work below is engineering experience that motivated them.
+## Featured repository
 
-## Selected projects
+### [ArabTube](https://github.com/ahmedawad72/ArabTube)
 
-### [Video Service](https://github.com/ahmedawad72/video-service) — reliable video processing
+A collaborative video-platform graduation project with an ASP.NET Core backend, SQL Server, Azure Blob Storage, and FFmpeg. Working on its video delivery and backend services sparked the independent Video Service project above.
 
-**Independent project (ongoing) · .NET 10, ASP.NET Core, EF Core, SQLite, FFmpeg, HLS, xUnit**
+## Engineering focus
 
-A standalone extension of my ArabTube graduation project. The service persists processing jobs, uses renewable leases and bounded retries for recovery, and validates HLS output before a processing attempt becomes eligible for playback. Integration tests exercise lifecycle, recovery, publication rollback, and blocked playback after failure. The repository includes its architecture, setup steps, tests, and evaluation tooling.
+I enjoy working through the failure cases behind seemingly simple features: interrupted jobs, stale workers, concurrent updates, authorization boundaries, and media that should never be served before validation. I use tests and observable state transitions to make those decisions easier to inspect.
 
-### AlDar — multi-teacher learning platform
+**Stack:** C#, ASP.NET Core, EF Core, SQL Server, SQLite, RabbitMQ, FFmpeg/HLS, xUnit, Docker, Angular.
 
-**ASP.NET Core (.NET 10), Angular, EF Core, SQL Server, xUnit, Bunny Stream**
-
-Developed the backend and Angular client for a multi-teacher platform. The design separates global accounts, teacher-space membership, assistant permissions, and course-access grants. It uses tenant-scoped authorization, revocable grants with optimistic concurrency, and hashed refresh-token rotation. The project also integrates resumable video uploads and signed playback, with unit and HTTP integration tests for access and session behavior.
-
-*The AlDar source repositories are private; this summary describes my engineering work without presenting them as publicly accessible.*
-
-### [ArabTube](https://github.com/ahmedawad72/ArabTube) — graduation project
-
-**Collaborative project · ASP.NET Core, SQL Server, Azure Blob Storage, FFmpeg, Identity, Serilog**
-
-Contributed to a layered video platform combining relational metadata, cloud storage, and FFmpeg transcoding into multiple output resolutions. I worked on caching, JWT authentication, and structured logging. Building ArabTube led me to investigate failure recovery, media validation, and publication consistency more deeply in Video Service.
-
-## Education and teaching
-
-- **B.Sc. in Computer Science**, Faculty of Computers and Artificial Intelligence, Beni-Suef University (2024). GPA: **3.22/4.00 (Very Good)**; ArabTube graduation project: **Excellent (A+)**.
-- **ICPC Community, Beni-Suef University:** progressed from Mentor to Vice Head and Head. Delivered algorithms and data-structures workshops for **200+ students**, coordinated **20+ mentors**, and coached teams that qualified for ECPC finals.
-- **Egyptian Collegiate Programming Contest finalist:** 2022 and 2023.
-- **Private ICT and Computer Science teacher:** teach programming, algorithms, SQL, networking, and computing across Cambridge/Edexcel IGCSE and American curricula.
-
-## Tools I use
-
-**Languages:** C#, C++, Python, SQL, JavaScript, TypeScript  
-**Backend and data:** ASP.NET Core, EF Core, SQL Server, PostgreSQL, SQLite, REST APIs  
-**Systems and media:** RabbitMQ, MassTransit, FFmpeg, HLS, Azure Blob Storage  
-**Testing and development:** xUnit, HTTP integration testing, Git, Docker, Angular
+Outside project work, I've mentored algorithms and problem solving in the Beni-Suef University ICPC community and reached the ECPC finals twice.
 
 ---
 
-📫 **Contact:** [aawad1130@gmail.com](mailto:aawad1130@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmed-awad-backend/)
+If you'd like to discuss backend systems or one of these projects, [get in touch](mailto:aawad1130@gmail.com).
