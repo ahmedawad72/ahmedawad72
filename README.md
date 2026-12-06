@@ -21,21 +21,21 @@ Building reliable APIs, background services, and data-intensive applications.
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/ahmedawad72/video-service">Video Service</a></h3>
-<p>A standalone FFmpeg/HLS processing service. Durable jobs, lease-based ownership, retries, output validation, and publication rules keep playback tied to a validated attempt.</p>
+<h3><a href="https://github.com/ahmedawad72/video-service">Video Service</a> · In development</h3>
+<p>I'm building a standalone FFmpeg/HLS processing service for integration with AlDar and ArabTube. Its job lifecycle addresses worker ownership, retries, output validation, and safe publication of playable media.</p>
 <p><img alt=".NET 10" src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" /> <img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" /></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/ahmedawad72/ArabTube">ArabTube</a></h3>
-<p>A collaborative video platform built with ASP.NET Core, SQL Server, Azure Blob Storage, and FFmpeg. The video delivery work inspired the independent Video Service project.</p>
+<p>A collaborative video platform built with ASP.NET Core, SQL Server, Azure Blob Storage, and FFmpeg. Its video delivery challenges inspired the independent Video Service project.</p>
 <p><img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" /> <img alt="SQL Server" src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" /> <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" /></p>
 </td>
 </tr>
 </table>
 
-### Currently building
+### AlDar · Built in August 2026
 
-**AlDar** is a multi-teacher learning platform with an ASP.NET Core backend and Angular client. I'm working on tenant-scoped access, course grants, session security, and protected video delivery. Its repositories are private.
+**AlDar** is a multi-teacher learning platform with an ASP.NET Core backend and Angular client. The ongoing Video Service project is being developed for integration with AlDar and ArabTube. The AlDar repositories are private.
 
 ## 🧰 Toolkit
 
