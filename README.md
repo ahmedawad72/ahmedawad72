@@ -22,7 +22,7 @@ A standalone FFmpeg/HLS processing service intended for integration with **AlDar
 
 ## Other projects
 
-### AlDar
+### AlDar &nbsp; <a href="https://github.com/ahmedawad72/AlDar-Client"><img alt="Frontend repository" src="https://img.shields.io/badge/Frontend_repository-167d7f?style=flat-square&logo=github&logoColor=white" /></a> <a href="https://github.com/ahmedawad72/AlDar-Backend"><img alt="Backend repository" src="https://img.shields.io/badge/Backend_repository-172b46?style=flat-square&logo=github&logoColor=white" /></a>
 
 A multi-teacher learning platform I built in **August 2026** with an ASP.NET Core backend and Angular client. The repositories are private; Video Service is the ongoing project planned for integration with the platform.
 
